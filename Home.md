@@ -1,4 +1,6 @@
-Welcome to the Animated-Toucan wiki!
+**Welcome to the Animated-Toucan wiki!**
+
+You will find here the images and frames used for the toucan animation clip:
 
 Toucan image:
 
